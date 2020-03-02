@@ -30,6 +30,9 @@ Premios: Según la posición del perro en el ranking, el dueño se llevará un p
 
 ## Historias de usuario y escenarios
 
+
+_Los escenarios aparecen primero el positivo y abajo el negativo en cada historia de usuario_
+
 1. Como administrador,
 Quiero registrar eventos de competición de tres tipos diferentes
 Para poder distinguir entre concursos de habilidad, belleza y carreras.
