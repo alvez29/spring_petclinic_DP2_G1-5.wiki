@@ -4,7 +4,8 @@ El problema a desarrollar se llevará a cabo en el contexto donde el sistema act
 
 
 ## Entidades involucradas
-Descripción de las entidades
+Descripción de las entidades:
+
 **Torneo:** Engloba todo tipos de torneos, que pueden ser de tres categorías: circuito de obstáculos, competición de belleza, y carrera. Un torneo se celebra cada cierto tiempo. Cada torneo tiene asociado un estado, una fecha, un dinero asignado a premios, un aforo, unos participantes, unos sponsors y unos jueces.
 
 **Clínica:** Se encarga de hacer la revisión médica a los perros antes de las competiciones, esto sirve para saber si son aptos para competir.
