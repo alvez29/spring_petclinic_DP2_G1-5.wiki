@@ -1,16 +1,27 @@
 ## Descripción del problema
-	El problema a desarrollar se llevará a cabo en el contexto donde el sistema actual “PetClinic” se modificará para que solo recoja datos de perros. Además, se añadirán las funcionalidades de registrar tres tipos diferentes de competiciones o torneos: Carreras, Belleza y Habilidad donde los perros podrán apuntarse. Una vez se hayan llevado a cabo las competiciones se podrán registrar los resultados de éstas. También se pueden registrar “sponsors” para las competiciones y jueces.
-Entidades involucradas
+	
+El problema a desarrollar se llevará a cabo en el contexto donde el sistema actual “PetClinic” se modificará para que solo recoja datos de perros. Además, se añadirán las funcionalidades de registrar tres tipos diferentes de competiciones o torneos: Carreras, Belleza y Habilidad donde los perros podrán apuntarse. Una vez se hayan llevado a cabo las competiciones se podrán registrar los resultados de éstas. También se pueden registrar “sponsors” para las competiciones y jueces.
+
+
+## Entidades involucradas
 Descripción de las entidades
 **Torneo:** Engloba todo tipos de torneos, que pueden ser de tres categorías: circuito de obstáculos, competición de belleza, y carrera. Un torneo se celebra cada cierto tiempo. Cada torneo tiene asociado un estado, una fecha, un dinero asignado a premios, un aforo, unos participantes, unos sponsors y unos jueces.
+
 **Clínica:** Se encarga de hacer la revisión médica a los perros antes de las competiciones, esto sirve para saber si son aptos para competir.
+
 **Veterinarios:** Cada clínica tiene asociado unos veterinarios que trabajan para ella. Estos son los encargados de evaluar a cada perro competidor.
+
 **Especificaciones de veterinarios:** Cada veterinario tiene sus especialidades. Cada uno se encargará de valorar a los perros.
+
 **Perro:** Competirá en los torneos y será evaluado en la clínica. Tiene asociado un dueño y una raza. Sustituye a Pet en PetClinic original.
+
 **Raza:** Raza del perro, esta puede tener distintos valores, siendo desconocido uno de ellos. Sustituye a PetType en PetClinic original.
+
 **Dueño:**Titular del perro, este se encargará de apuntar al perro en la categoría de competición que desee.
 Sponsor: Marcas que patrocinan el evento. Gracias a ellos se puede celebrar las competiciones. Aportan dinero.
+
 **Jueces:** Cada torneo tiene unos jueces que valoran las diferentes categorías de eventos. En los de obstáculos valoran el recorrido del perro, en los de bellezas la postura, la forma, el color y demás variables y en la de carrera, que no se cometa ninguna falta.
+
 **Resultados:** Cada categoría de torneo debe de tener un resultado. En base a este resultado se reparten los premios.
 Premios: Según la posición del perro en el ranking, el dueño se llevará un premio. Estos pueden ser descuentos o visitas gratis a las clínicas veterinarias.
  
