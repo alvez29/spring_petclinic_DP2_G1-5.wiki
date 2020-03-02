@@ -18,7 +18,7 @@ Descripción de las entidades:
 
 **Raza:** Raza del perro, esta puede tener distintos valores, siendo desconocido uno de ellos. Sustituye a PetType en PetClinic original.
 
-**Dueño:**Titular del perro, este se encargará de apuntar al perro en la categoría de competición que desee.
+**Dueño:** Titular del perro, este se encargará de apuntar al perro en la categoría de competición que desee.
 Sponsor: Marcas que patrocinan el evento. Gracias a ellos se puede celebrar las competiciones. Aportan dinero.
 
 **Jueces:** Cada torneo tiene unos jueces que valoran las diferentes categorías de eventos. En los de obstáculos valoran el recorrido del perro, en los de bellezas la postura, la forma, el color y demás variables y en la de carrera, que no se cometa ninguna falta.
@@ -41,21 +41,21 @@ Escenarios:
 Quiero que el sistema permita restringir la participación de ciertas razas caninas
 Para poder organizar competiciones equilibradas o específicamente centradas en razas.
 Escenarios:
-	+  El veterinario da el visto bueno y apunta a un galgo a la carrera de la próxima semana
-	-  El veterinario da el visto bueno al estado de un pastor alemán pero no puede estar apuntado a un concurso de belleza de perros yorkshire.
++  El veterinario da el visto bueno y apunta a un galgo a la carrera de la próxima semana
+-  El veterinario da el visto bueno al estado de un pastor alemán pero no puede estar apuntado a un concurso de belleza de perros yorkshire.
 
 3. Como administrador
 Quiero obligar a especificar la raza del perro que vaya a entrar en la competición para poder hacer una división por razas si fuese necesario
-
-Añadir un perro en una competición
-Que se intente añadir un perro que no tenga raza asignada 
+Escenarios:
++ Añadir un perro en una competición
+- Que se intente añadir un perro que no tenga raza asignada 
 
 
 4. Como administrador
 Quiero guardar a todos los participantes, estado, sponsors, jueces, dinero asignado a premios y la cantidad máxima de asistentes para tener un control exhaustivo de los torneos realizados
-
-Por muy extensa que sea la lista de participantes o sponsors no habrá ningún problema de administración
-No puede haber un torneo PENDIENTE sin alguno de estos campos vacíos
+Escenarios:
++ Por muy extensa que sea la lista de participantes o sponsors no habrá ningún problema de administración
+- No puede haber un torneo PENDIENTE sin alguno de estos campos vacíos
 
 
 5. Como administrador,
