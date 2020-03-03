@@ -1,0 +1,1 @@
+Esta pagina servirá para registrar problemas que nos encontramos en la realización de las historias de usuario.
