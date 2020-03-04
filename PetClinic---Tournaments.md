@@ -105,11 +105,12 @@ Escenarios:
 
 
 11. Como veterinario
-Quiero poder registrar solo una visita si la clinica está certificada
+Que registra las visitas,
+Quiero poder comprobar si la clínica en la que se realiza un control está certificada
 Para cumplir la normativa del torneo.
 Escenarios:
-Una visita está registrada en una clínica certificada
-Una visita está registrada en una clínica no certificada
++Una visita está registrada en una clínica certificada
+-Una visita está registrada en una clínica no certificada
 
 
 12. Como administrador,
