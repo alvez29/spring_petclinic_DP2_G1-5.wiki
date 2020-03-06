@@ -109,8 +109,8 @@ Que registra las visitas,
 Quiero poder comprobar si la clínica en la que se realiza un control está certificada
 Para cumplir la normativa del torneo.
 Escenarios:
-+ Una visita está registrada en una clínica Canin Vet, que está certificada
-- Una visita se quiere registrar en la clínica Invent Vet, que no está resgistrada
++ Una visita con atributo "Competition Check" PASSED o NOT PASSED es registrada en una clínica Canin Vet, que está certificada.
+- Una visita con atributo "Competition Check" PASSED o NOT PASSED es registrada en una clínica Invent Vet, que no está registrada
 
 
 12. Como administrador,
