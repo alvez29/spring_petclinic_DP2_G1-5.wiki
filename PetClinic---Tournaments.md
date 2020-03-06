@@ -72,8 +72,8 @@ Escenarios:
 Quiero que los torneos se tengan los estados: BORRADOR, PENDIENTE y FINALIZADO dependiendo de si se cumplen los requisitos necesarios para que pueda celebrarse.
 Para tener un resumen del estado del torneo sin tener que consultar todas las condiciones.
 Escenarios:
-+Aparece como BORRADOR un torneo que no alcanza los objetivos de sponsor.
--La fecha del torneo ha expirado pero sigue apareciendo como PENDIENTE.
++ Aparece como BORRADOR un torneo que no alcanza los objetivos de sponsor.
+- La fecha del torneo ha expirado pero sigue apareciendo como PENDIENTE.
 
 
 7. Como administrador,
@@ -88,14 +88,14 @@ Escenarios:
 Quiero tener la posibilidad de asignar perros a un torneo 
 Para controlar la participación en el torneo.
 Escenarios:
-Un perro es incluido en el torneo por el administrador
-El administrador intenta añadir un perro al evento pero no ha pasado la revisión obligatoria.
++ Un perro es incluido en el torneo por el administrador
+- El administrador intenta añadir un perro al evento pero no ha pasado la revisión obligatoria.
 
 9. Como administrador
 Quiero que los premios se calculen automáticamente con el presupuesto asignado a premios (50% para el primer puesto, 35% para el segundo y 15% para el tercero) para que la asignación, división y adjudicación de los premios sea equitativa e idéntica en todos las competiciones.
 Escenarios:
-Se deduce el premio automáticamente por muchos sponsors que participen en el concurso
-Las asignaciones no se corresponden con los porcentajes acordados.
++ Se deduce el premio automáticamente por muchos sponsors que participen en el concurso
+- Las asignaciones no se corresponden con los porcentajes acordados.
 
 10. Como administrador
 Quiero almacenar de los sponsors un nombre, la cantidad de dinero que aporta a un evento y una url para tener un registro de ellos.
@@ -109,8 +109,8 @@ Que registra las visitas,
 Quiero poder comprobar si la clínica en la que se realiza un control está certificada
 Para cumplir la normativa del torneo.
 Escenarios:
-+Una visita está registrada en una clínica Canin Vet, que está certificada
--Una visita se quiere registrar en la clínica Invent Vet, que no está resgistrada
++ Una visita está registrada en una clínica Canin Vet, que está certificada
+- Una visita se quiere registrar en la clínica Invent Vet, que no está resgistrada
 
 
 12. Como administrador,
