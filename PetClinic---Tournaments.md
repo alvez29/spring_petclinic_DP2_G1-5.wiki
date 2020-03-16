@@ -38,7 +38,7 @@ Quiero registrar eventos de competición de tres tipos diferentes
 Para poder distinguir entre concursos de habilidad, belleza y carreras.
 Escenarios:
 + El administrador registra un torneo de tipo carrera para poder especificar
--  El administrador registra un torneo pero no podrá tener resultados ni ganadores si no se especifica de qué tipo es.
+- El administrador no podrá registrar un torneo hasta que no sepa de tipo será.
 
 2. Como administrador,
 Quiero que el sistema permita restringir la participación de ciertas razas caninas
