@@ -162,11 +162,12 @@ Escenarios:
 - Se obtienen los resultados, y falta una puntuación de un juez.
 
 17. Como administrador,
-Quiero que un perro no compita dos veces el mismo dia,
-Para evitar fatigas y malestares a los perros.
+Que se encarga de la creación de los torneos
+Quiero que se muestre en un mapa el lugar donde se realizará dicho torneo,
+Para que quede claro de forma visual el recinto donde se realizará.
 Escenarios:
-+ Se intenta registrar un perro en un competición.
-- Se intenta registrar un perro en dos competiciones.
++ La API encuentra el lugar al que hacemos referencia y lo muestra en el mapa.
+- La aPI no escuentra el lugar y mostrará un error en pantalla.
 
 
 18. Como veterinario,
