@@ -42,6 +42,7 @@ Escenarios:
 - El administrador no podrá registrar un torneo hasta que no sepa de tipo será.
 
 2. Como administrador,
+Que regula las competiciones,
 Quiero que el sistema permita restringir la participación de ciertas razas caninas
 Para poder organizar competiciones equilibradas o específicamente centradas en razas.
 Escenarios:
@@ -49,13 +50,15 @@ Escenarios:
 -  El veterinario da el visto bueno al estado de un pastor alemán pero no puede estar apuntado a un concurso de belleza de perros yorkshire.
 
 3. Como administrador
+Que regula las competiciones,
 Quiero obligar a especificar la raza del perro que vaya a entrar en la competición para poder hacer una división por razas si fuese necesario
 Escenarios:
 + Añadir un perro en una competición
 - Que se intente añadir un perro que no tenga raza asignada 
 
 
-4. Como administrador
+4. Como administrador,
+Que gestiona el sistema,
 Quiero guardar a todos los participantes, estado, sponsors, jueces, dinero asignado a premios y la cantidad máxima de asistentes para tener un control exhaustivo de los torneos realizados
 Escenarios:
 + Por muy extensa que sea la lista de participantes o sponsors no habrá ningún problema de administración
@@ -63,13 +66,15 @@ Escenarios:
 
 
 5. Como administrador,
+Que controla los ingresos,
 Quiero que solo se puede celebrar un torneo si el dinero proporcionado por los sponsors es 7.000€
 Para poder celebrar el evento con total liquidez.
 Escenarios:
 + Se celebra un torneo porque el la cantidad recaudada es de 10.000€.
 - No se puede celebrar un torneo porque la cantidad recaudada es de 5.000€.
 
-6. Como administrador 
+6. Como administrador ,
+Que se encarga de organizar los torneos,
 Quiero que los torneos se tengan los estados: BORRADOR, PENDIENTE y FINALIZADO dependiendo de si se cumplen los requisitos necesarios para que pueda celebrarse.
 Para tener un resumen del estado del torneo sin tener que consultar todas las condiciones.
 Escenarios:
@@ -78,6 +83,7 @@ Escenarios:
 
 
 7. Como administrador,
+Como organizador de eventos,
 Quiero que el sistema no pueda registrar dos torneos el mismo día
 Para no perder potenciales espectadores y participantes de  torneos  al tener que elegir.
 Escenarios:
@@ -85,14 +91,16 @@ Escenarios:
 -  El administrador no intenta registrar un concurso de belleza el mismo día que la carrera de galgos pero no el sistema no lo permite
 
 
-8. Como administrador
+8. Como administrador,
+Como encargado del sistema,
 Quiero tener la posibilidad de asignar perros a un torneo 
 Para controlar la participación en el torneo.
 Escenarios:
 + Un perro es incluido en el torneo por el administrador
 - El administrador intenta añadir un perro al evento pero no ha pasado la revisión obligatoria.
 
-9. Como administrador
+9. Como administrador,
+Que regula los ingresos, y premios,
 Quiero que los premios se calculen automáticamente con el presupuesto asignado a premios (50% para el primer puesto, 35% para el segundo y 15% para el tercero) para que la asignación, división y adjudicación de los premios sea equitativa e idéntica en todos las competiciones.
 Escenarios:
 + Se deduce el premio automáticamente por muchos sponsors que participen en el concurso
