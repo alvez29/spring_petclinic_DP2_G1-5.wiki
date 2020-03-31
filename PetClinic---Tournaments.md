@@ -34,11 +34,8 @@ Premios: Según la posición del perro en el ranking, el dueño se llevará un p
 _Los escenarios aparecen en el orden: primero el positivo y abajo el negativo en cada historia de usuario_
 
 1. Como administrador,
-
 Que se encarga de la organización de eventos,
-
 Quiero registrar eventos de competición de tres tipos diferentes
-
 Para poder distinguir entre concursos de habilidad, belleza y carreras.
 Escenarios:
 + El administrador registra un torneo de tipo carrera para poder especificar
