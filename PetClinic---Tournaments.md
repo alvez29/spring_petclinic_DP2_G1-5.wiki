@@ -106,7 +106,8 @@ Escenarios:
 + Se deduce el premio automáticamente por muchos sponsors que participen en el concurso
 - Las asignaciones no se corresponden con los porcentajes acordados.
 
-10. Como administrador
+10. Como administrador,
+Que gestiona el sistema,
 Quiero almacenar de los sponsors un nombre, la cantidad de dinero que aporta a un evento y una url para tener un registro de ellos.
 Escenarios:
 + El administrador puede almacenar sponsors con presupuestos standar
@@ -123,6 +124,7 @@ Escenarios:
 
 
 12. Como administrador,
+Que proporcionará los premios,
 Quiero obtener los resultados de las competiciones ya realizadas,
 Para poder consultar los resultados.
 Escenarios:
