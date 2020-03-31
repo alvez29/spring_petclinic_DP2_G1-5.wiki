@@ -124,21 +124,22 @@ Escenarios:
 
 
 12. Como administrador,
-Que proporcionará los premios,
+Que organizará los resultados,
 Quiero obtener los resultados de las competiciones ya realizadas,
 Para poder consultar los resultados.
 Escenarios:
 + Hay resultados, y el sistema los devuelve. 
 - Se intenta obtener resultados de una competición no celebrada, y no se devuelve un resultado.
 
-13. Como administrador
+13. Como administrador,
+Que gestionará los premios,
 Quiero poder visualizar los resultados de una  carrera, con el nombre del perro, tiempo y su respectiva posición.
 Para poder asignar los premios a los perros  ganadores.
 Escenarios:
 + La carrera se ha disputado y los datos están disponibles.
 - La carrera se ha disputado pero los datos aún no están disponibles.
 
-14. Como administrador 
+14. Como administrador,
 Quiero poder visualizar los resultados de una carrera de habilidad, con el nombre del perro, tiempo con penalizaciones y su respectiva posición
 Para poder asignar los premios a los perros ganadores.
 Escenarios:
