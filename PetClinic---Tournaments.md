@@ -51,10 +51,10 @@ Escenarios:
 
 3. Como administrador
 Que regula las competiciones,
-Quiero obligar a especificar la raza del perro que vaya a entrar en la competición para poder hacer una división por razas si fuese necesario
+Quiero que el sistema no me permita introducir dos resultados para un perro en un mismo torneo
 Escenarios:
-+ Añadir un perro en una competición
-- Que se intente añadir un perro que no tenga raza asignada 
++ Añadir el resultado de Basil en el concurso de bella Beauty ConTEST con las puntuaciones: 7,7,7,7
+- Forzamos en la barra de navegación a intentar añadir de nuevo el mismo resultado a Basil, pero el sistema no lo permite.
 
 
 4. Como administrador,
