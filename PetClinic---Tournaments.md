@@ -70,8 +70,8 @@ Que controla los ingresos,
 Quiero que solo se puede celebrar un torneo si el dinero proporcionado por los sponsors es 7.000€
 Para poder celebrar el evento con total liquidez.
 Escenarios:
-+ Se celebra un torneo porque el la cantidad recaudada es de 10.000€.
-- No se puede celebrar un torneo porque la cantidad recaudada es de 5.000€.
++ Se puede poner en estado PENDIENTE la carrera Second Race porque el la cantidad recaudada es de 10.000€.
+- No se puede poner en estado PENDIENTE la carrera Second Race porque la cantidad recaudada es de 5.000€.
 
 6. Como administrador ,
 Que se encarga de organizar los torneos,
