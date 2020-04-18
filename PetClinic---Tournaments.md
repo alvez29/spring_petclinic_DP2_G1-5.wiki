@@ -78,8 +78,8 @@ Que se encarga de organizar los torneos,
 Quiero que los torneos se tengan los estados: BORRADOR, PENDIENTE y FINALIZADO dependiendo de si se cumplen los requisitos necesarios para que pueda celebrarse.
 Para tener un resumen del estado del torneo sin tener que consultar todas las condiciones.
 Escenarios:
-+ Aparece como BORRADOR un torneo que no alcanza los objetivos de sponsor.
-- La fecha del torneo ha expirado pero sigue apareciendo como PENDIENTE.
++ Se puede cambiar el estado de BORRADOR a PENDIENTE a un torneo que cumple todas las condiciones.
+- Aparece como BORRADOR un torneo que no disponga de jueces.
 
 
 7. Como administrador,
