@@ -103,7 +103,7 @@ Escenarios:
 Que regula los ingresos, y premios,
 Quiero que los premios se calculen automáticamente con el presupuesto asignado a premios (50% para el primer puesto, 35% para el segundo y 15% para el tercero) para que la asignación, división y adjudicación de los premios sea equitativa e idéntica en todos las competiciones.
 Escenarios:
-+ Se deduce el premio automáticamente por muchos sponsors que participen en el concurso
++ Los premios son consecuentes a la cantidad de dinero destinado a ello y a los porcentajes definidos
 - Las asignaciones no se corresponden con los porcentajes acordados.
 
 10. Como administrador,
