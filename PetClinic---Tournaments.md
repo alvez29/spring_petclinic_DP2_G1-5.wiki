@@ -59,10 +59,10 @@ Escenarios:
 
 4. Como administrador,
 Que gestiona el sistema,
-Quiero guardar a todos los participantes, estado, sponsors, jueces, dinero asignado a premios y la cantidad máxima de asistentes para tener un control exhaustivo de los torneos realizados
+Quiero guardar a todos los participantes, estado, sponsors, jueces, localizacion (canodromo, lugar o circuito), dinero asignado a premios y la cantidad máxima de asistentes para tener un control exhaustivo de los torneos realizados
 Escenarios:
-+ Por muy extensa que sea la lista de participantes o sponsors no habrá ningún problema de administración
-- No puede haber un torneo PENDIENTE sin alguno de estos campos vacíos
++ El torneo se podrá crear en estado DRAFT con los datos mínimos necesario, por ejemplo: una carrera con 2 participantes, 1 sponsor, 1 juez, una localizacion, con un dinero asignado a premios y una cantidad máxima de asistentes. 
+- No puedo crear un torneo en DRAFT sin el dinero asignado a premios. 
 
 
 5. Como administrador,
