@@ -5,3 +5,7 @@ Esta pagina servirá para registrar problemas que nos encontramos en la realizac
 * **Problema con la API de Google Maps**: En un principio implementamos la API de Google Maps para mostrar el mapa en la aplicación. Nos dimos cuenta que Google Maps nos hacía cargos en nuestra cuenta por hacer peticiones a la API. Debido a este "problema" optamos por utilizar la API LocationIQ.
 
 * **Problema con los tests de servicios**: Nos topamos con errores de persistencia de la base de datos y las relaciones de entidades a la hora de hacer pruebas de servicios de los tres tipos de Torneos.
+
+* **Errores detectados gracias a las pruebas**: Falta de validación de la clase Judge y ResultTime
+
+* **Algunos escenarios negativos no pueden ser representados en pruebas de interfaz**: Esto ocurre las historias de usuario 1 y 9. En la historia 1 no tiene sentido un caso negativo, ya que con la implementación con botones solo puedes crear un torneo si clicas en una de sus tres opciones, no dando posibilidad a crear un torneo de otra modalidad. En la 9 tampoco tiene sentido una prueba de interfaz negativa, ya que los cálculos se almacenan como propiedades derivadas que se calculan automáticamente.
