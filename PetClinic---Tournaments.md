@@ -111,7 +111,7 @@ Que gestiona el sistema,
 Quiero almacenar de los sponsors un nombre, la cantidad de dinero que aporta a un evento y una url para tener un registro de ellos.
 Escenarios:
 + El administrador puede almacenar sponsors con presupuestos standar
-- Se pueden publicar sponsors con urls no válidas
+- No se puede asignar un nuevo sponsor porque ya hay uno en el mismo torneo con ese nombre
 
 
 11. Como veterinario
