@@ -37,7 +37,7 @@ _Los escenarios aparecen en el orden: primero el positivo y abajo el negativo en
 Que se encarga de la organización de eventos,
 Quiero registrar eventos de competición de tres tipos diferentes
 Para poder distinguir entre concursos de habilidad, belleza y carreras.
-Escenarios:_(TournamentRegister)_
+Escenarios:_**(TournamentRegister)**_
 + El administrador registra un torneo de tipo carrera para poder especificar
 - El administrador no podrá registrar un torneo hasta que no sepa de tipo será.
  
@@ -52,7 +52,7 @@ Escenarios:
 3. Como administrador
 Que regula las competiciones,
 Quiero que el sistema no me permita introducir dos resultados para un perro en un mismo torneo
-Escenarios:_(DuplicatedREsultForADogInTournamnet)_
+Escenarios:_**(DuplicatedREsultForADogInTournamnet)**_
 + Añadir el resultado de Basil en el concurso de bella Beauty ConTEST con las puntuaciones: 7,7,7,7
 - Forzamos en la barra de navegación a intentar añadir de nuevo el mismo resultado a Basil, pero el sistema no lo permite.
 
@@ -60,7 +60,7 @@ Escenarios:_(DuplicatedREsultForADogInTournamnet)_
 4. Como administrador,
 Que gestiona el sistema,
 Quiero guardar a todos los participantes, estado, sponsors, jueces, localizacion (canodromo, lugar o circuito), dinero asignado a premios y la cantidad máxima de asistentes para tener un control exhaustivo de los torneos realizados
-Escenarios:_(MinimunDataForATournamentPositive)_
+Escenarios:_**(MinimunDataForATournamentPositive)**_
 + El torneo se podrá crear en estado DRAFT con los datos mínimos necesario, por ejemplo: una carrera con 2 participantes, 1 sponsor, 1 juez, una localizacion, con un dinero asignado a premios y una cantidad máxima de asistentes. 
 - No puedo crear un torneo en DRAFT sin el dinero asignado a premios. 
 
@@ -77,7 +77,7 @@ Escenarios:_**(PendingSponsorAmount)**_
 Que se encarga de organizar los torneos,
 Quiero que los torneos se tengan los estados: BORRADOR, PENDIENTE y FINALIZADO dependiendo de si se cumplen los requisitos necesarios para que pueda celebrarse.
 Para tener un resumen del estado del torneo sin tener que consultar todas las condiciones.
-Escenarios:_(TournamentStatus)_
+Escenarios:_**(TournamentStatus)**_
 + Se puede cambiar el estado de BORRADOR a PENDIENTE a un torneo que cumple todas las condiciones.
 - Aparece como BORRADOR un torneo que no disponga de jueces.
 
@@ -102,14 +102,14 @@ Escenarios:
 9. Como administrador,
 Que regula los ingresos, y premios,
 Quiero que los premios se calculen automáticamente con el presupuesto asignado a premios (50% para el primer puesto, 35% para el segundo y 15% para el tercero) para que la asignación, división y adjudicación de los premios sea equitativa e idéntica en todos las competiciones.
-Escenarios:_(RewardPercentage)_
+Escenarios:_**(RewardPercentage)**_
 + Los premios son consecuentes a la cantidad de dinero destinado a ello y a los porcentajes definidos
 - Las asignaciones no se corresponden con los porcentajes acordados.
 
 10. Como administrador,
 Que gestiona el sistema,
 Quiero almacenar de los sponsors un nombre, la cantidad de dinero que aporta a un evento y una url para tener un registro de ellos.
-Escenarios:_(AddSponsor)_
+Escenarios:_**(AddSponsor)**_
 + El administrador puede almacenar sponsors con presupuestos standar
 - No se puede asignar un nuevo sponsor porque ya hay uno en el mismo torneo con ese nombre
 
@@ -118,7 +118,7 @@ Escenarios:_(AddSponsor)_
 Que registra las visitas,
 Quiero poder comprobar si la clínica en la que se realiza un control está certificada
 Para cumplir la normativa del torneo.
-Escenarios:_(PassedVisit)_
+Escenarios:_**(PassedVisit)**_
 + Una visita con atributo "Competition Check" PASSED o NOT PASSED es registrada en una clínica Canin Vet, que está certificada.
 - Una visita con atributo "Competition Check" PASSED o NOT PASSED es registrada en una clínica Invent Vet, que no está registrada
 
@@ -127,7 +127,7 @@ Escenarios:_(PassedVisit)_
 Que organizará los resultados,
 Quiero obtener los resultados de las competiciones ya realizadas,
 Para poder consultar los resultados.
-Escenarios:_(ShowResult)_
+Escenarios:_**(ShowResult)**_
 + Hay resultados, y el sistema los devuelve. 
 - Se intenta obtener resultados de una competición no celebrada, y no se devuelve un resultado.
 
