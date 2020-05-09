@@ -37,11 +37,10 @@ _Los escenarios aparecen en el orden: primero el positivo y abajo el negativo en
 Que se encarga de la organización de eventos,
 Quiero registrar eventos de competición de tres tipos diferentes
 Para poder distinguir entre concursos de habilidad, belleza y carreras.
-Escenarios:
+Escenarios:_(TournamentRegister)_
 + El administrador registra un torneo de tipo carrera para poder especificar
 - El administrador no podrá registrar un torneo hasta que no sepa de tipo será.
- _(Tournament Register)_
-
+ 
 2. Como administrador,
 Que regula las competiciones,
 Quiero que el sistema permita restringir la participación de ciertas razas caninas
