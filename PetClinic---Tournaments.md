@@ -1,4 +1,4 @@
-## Descripción del problema
+****## Descripción del problema
 	
 El problema a desarrollar se llevará a cabo en el contexto donde el sistema actual “PetClinic” se modificará para que solo recoja datos de perros. Además, se añadirán las funcionalidades de registrar tres tipos diferentes de competiciones o torneos: Carreras, Belleza y Habilidad donde los perros podrán apuntarse. Una vez se hayan llevado a cabo las competiciones se podrán registrar los resultados de éstas. También se pueden registrar “sponsors” para las competiciones y jueces.
 
@@ -69,7 +69,7 @@ Escenarios:_(MinimunDataForATournamentPositive)_
 Que controla los ingresos,
 Quiero que solo se puede celebrar un torneo si el dinero proporcionado por los sponsors es 7.000€
 Para poder celebrar el evento con total liquidez.
-Escenarios:_(PendingSponsorAmount)_
+Escenarios:_**(PendingSponsorAmount)**_
 + Se puede poner en estado PENDIENTE la carrera Second Race porque el la cantidad recaudada es de 10.000€.
 - No se puede poner en estado PENDIENTE la carrera Second Race porque la cantidad recaudada es de 5.000€.
 
