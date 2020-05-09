@@ -40,7 +40,7 @@ Para poder distinguir entre concursos de habilidad, belleza y carreras.
 Escenarios:
 + El administrador registra un torneo de tipo carrera para poder especificar
 - El administrador no podrá registrar un torneo hasta que no sepa de tipo será.
-_(Tounament Register)_
+ _(Tournament Register)_
 
 2. Como administrador,
 Que regula las competiciones,
