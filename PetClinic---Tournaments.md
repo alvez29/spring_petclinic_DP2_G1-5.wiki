@@ -45,9 +45,9 @@ Escenarios:_**(TournamentRegister)**_
 Que regula las competiciones,
 Quiero que el sistema permita restringir la participación de ciertas razas caninas
 Para poder organizar competiciones equilibradas o específicamente centradas en razas.
-Escenarios:
+Escenarios: _**(PetTypeTournament)**_
 +  El veterinario da el visto bueno y apunta a un galgo a la carrera de la próxima semana
--  El veterinario da el visto bueno al estado de un pastor alemán pero no puede estar apuntado a un concurso de belleza de perros yorkshire.
+-  El veterinario da el visto bueno al estado de un beagle pero no puede estar apuntado a una carrera de galgos.
 
 3. Como administrador
 Que regula las competiciones,
@@ -86,16 +86,16 @@ Escenarios:_**(TournamentStatus)**_
 Como organizador de eventos,
 Quiero que el sistema no pueda registrar dos torneos el mismo día
 Para no perder potenciales espectadores y participantes de  torneos  al tener que elegir.
-Escenarios:
+Escenarios: _**(ReservedDate)**_
 +  El administrador guarda correctamente una carrera de galgos.
--  El administrador no intenta registrar un concurso de belleza el mismo día que la carrera de galgos pero no el sistema no lo permite
+-  El administrador intenta registrar un concurso de belleza el mismo día que la carrera de galgos pero el sistema no lo permite
 
 
 8. Como administrador,
 Como encargado del sistema,
 Quiero tener la posibilidad de asignar perros a un torneo 
 Para controlar la participación en el torneo.
-Escenarios:
+Escenarios:_**(AddDogTournament)**_
 + Un perro es incluido en el torneo por el administrador
 - El administrador intenta añadir un perro al evento pero no ha pasado la revisión obligatoria.
 
@@ -127,7 +127,7 @@ Escenarios:_**(PassedVisit)**_
 Que organizará los resultados,
 Quiero obtener los resultados de las competiciones ya realizadas,
 Para poder consultar los resultados.
-Escenarios:_**(ShowResult)**_
+Escenarios:_**(ShowResults)**_
 + Hay resultados, y el sistema los devuelve. 
 - Se intenta obtener resultados de una competición no celebrada, y no se devuelve un resultado.
 
@@ -142,17 +142,16 @@ Escenarios:
 14. Como administrador,
 Quiero poder visualizar los resultados de una carrera de habilidad, con el nombre del perro, tiempo con penalizaciones y su respectiva posición
 Para poder asignar los premios a los perros ganadores.
-Escenarios:
+Escenarios: _**(ShowResultHability)**_
 + El perro ganador, sale como ganador en los resultados y se lleva el premio
 - El cuarto clasificado sale como ganador en los resultados y se lleva un premio que no le corresponde.
 
 15. Como administrador
 Quiero que la revisión obligatoria del perro a participar en la competición se haga con un máximo de un mes de antelación. 
 Para asegurar que el perro a competir está en condiciones óptimas
-Escenarios:
+Escenarios: 
 + Un perro de una competición tiene registrada una visita a una clínica dentro del periodo de un mes.
 - Un perro de una competición no tiene registrado ninguna visita entre el día de realización de la competición y un mes atrás.
-
 
 16. Como administrador,
 Quiero ver las puntuaciones que los jueces dieron en los diferentes o apartados en los concursos de belleza.
@@ -165,7 +164,7 @@ Escenarios:
 Que se encarga de la creación de los torneos
 Quiero que se muestre en un mapa el lugar donde se realizará dicho torneo,
 Para que quede claro de forma visual el recinto donde se realizará.
-Escenarios:
+Escenarios: _**(APIFindPlace)**_
 + La API encuentra el lugar al que hacemos referencia y lo muestra en el mapa.
 - La aPI no escuentra el lugar y mostrará un error en pantalla.
 
