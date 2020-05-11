@@ -158,7 +158,7 @@ Quiero ver las puntuaciones que los jueces dieron en los diferentes apartados en
 Para poder dar un resultado general.
 Escenarios: _**(ShowResultBeauty)**_
 + Se obtienen los resultados, se suman y esta todo correcto.
-- Se obtienen los resultados y la suma de las puntuaciones son incorrectas.
+- Se obtienen los resultados y la suma de las puntuaciones son incorrectas con el total.
 
 17. Como administrador,
 Que se encarga de la creación de los torneos
