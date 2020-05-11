@@ -1,4 +1,4 @@
-****## Descripción del problema
+## Descripción del problema
 	
 El problema a desarrollar se llevará a cabo en el contexto donde el sistema actual “PetClinic” se modificará para que solo recoja datos de perros. Además, se añadirán las funcionalidades de registrar tres tipos diferentes de competiciones o torneos: Carreras, Belleza y Habilidad donde los perros podrán apuntarse. Una vez se hayan llevado a cabo las competiciones se podrán registrar los resultados de éstas. También se pueden registrar “sponsors” para las competiciones y jueces.
 
