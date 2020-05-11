@@ -154,11 +154,11 @@ Escenarios:
 - Un perro de una competición no tiene registrado ninguna visita entre el día de realización de la competición y un mes atrás.
 
 16. Como administrador,
-Quiero ver las puntuaciones que los jueces dieron en los diferentes o apartados en los concursos de belleza.
+Quiero ver las puntuaciones que los jueces dieron en los diferentes apartados en los concursos de belleza.
 Para poder dar un resultado general.
-Escenarios:
+Escenarios: _**(ShowResultBeauty)**_
 + Se obtienen los resultados, se suman y esta todo correcto.
-- Se obtienen los resultados, y falta una puntuación de un juez.
+- Se obtienen los resultados y la suma de las puntuaciones son incorrectas.
 
 17. Como administrador,
 Que se encarga de la creación de los torneos
