@@ -135,7 +135,7 @@ Escenarios:_**(ShowResults)**_
 Que gestionará los premios,
 Quiero poder visualizar los resultados de una  carrera, con el nombre del perro, tiempo y su respectiva posición.
 Para poder asignar los premios a los perros  ganadores.
-Escenarios:
+Escenarios:_**(ShowResultRace)**_
 + La carrera se ha disputado y los datos están disponibles.
 - La carrera se ha disputado pero los datos aún no están disponibles.
 
