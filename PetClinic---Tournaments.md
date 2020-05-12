@@ -149,7 +149,7 @@ Escenarios: _**(ShowResultHability)**_
 15. Como administrador
 Quiero que la revisión obligatoria del perro a participar en la competición se haga con un máximo de un mes de antelación. 
 Para asegurar que el perro a competir está en condiciones óptimas
-Escenarios: 
+Escenarios: _**(petWithVisitPeriod)**_
 + Un perro de una competición tiene registrada una visita a una clínica dentro del periodo de un mes.
 - Un perro de una competición no tiene registrado ninguna visita entre el día de realización de la competición y un mes atrás.
 
