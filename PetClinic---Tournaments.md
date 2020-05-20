@@ -173,8 +173,8 @@ Escenarios: _**(APIFindPlace)**_
 Quiero que cuando registre la visita de un perro automáticamente me muestre si la visita será gratuita o no
 Para no tener que estar comprobando la lista de perros ganadores de las últimas competiciones y poder conceder el descuento rápidamente.
 Escenarios:
-+  El veterinario registra la visita de un perro ganador y el sistema le informa que    la visita es gratuita
--  El veterinario registra la visita de un perro no ganador y el sistema no muestra ningún tipo de mensaje
++  El veterinario registra la visita de un perro ganador y el sistema le informa que la visita es gratuita
+-  El veterinario registra la visita de un perro no ganador y el sistema lo muestra en un mensaje
 	
 19. Como administrador	
 Quiero poder eliminar perros de forma automática de la lista de premiados si el resultado de la competición por la que accede a ella ha sido eliminado.
