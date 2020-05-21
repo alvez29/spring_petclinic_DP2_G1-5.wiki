@@ -188,6 +188,6 @@ Escenarios:
 Quiero que los tres primeros clasificados de la lista de resultados reciban sus premios correspondientes.
 Para poder llevar un control sobre los premios.
 Escenarios:
-+ Los tres primeros clasificados reciben premio
-- Los cuatro primeros clasificados reciben premio
++ El primer clasificado de la carrera First Race tiene las visitas gratis
+- El cuarto clasificado no recibe premio
 
