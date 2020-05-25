@@ -13,4 +13,5 @@ _Lunes 30 marzo de 2020_
 <br>
 <br>
 **Análisis retrospectivo:**
+El último fin de semana se hicieron muchas pruebas atrasadas. No obstante el equipo cumple con los plazos
 
