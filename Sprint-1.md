@@ -11,3 +11,4 @@ _Lunes 2 marzo de 2020_
 <br>
 <br>
 **Análisis retrospectivo:**
+El grupo se reunió para acabar de idear las historias de usuario y terminar los escenarios. Fue una tarea en grupo en la que todo el grupo aportó.
