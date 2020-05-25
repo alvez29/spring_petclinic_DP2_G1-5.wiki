@@ -2,7 +2,7 @@ _Lunes 2 marzo de 2020_
 
 * **Nivel de acabado:** Nivel 9
 <br>
-* **Avanze del Sprint:**
+* **Avance del Sprint:**
 <br>
 **1. Documento de descripción del proyecto:** Se ha generado una hoja de la wiki donde se desarrolla este punto.
 <br>
