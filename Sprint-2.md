@@ -15,4 +15,4 @@ _Lunes 30 marzo de 2020_
 **Análisis retrospectivo:**
 El último fin de semana se hicieron muchas pruebas atrasadas. No obstante el equipo cumple con los plazos. Estimación de tiempo:
 * **Álvaro:** 45 horas
-* **Álvaro:** 56 horas
+* **Pablo:** 56 horas
