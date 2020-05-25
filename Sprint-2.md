@@ -5,7 +5,7 @@ _Lunes 30 marzo de 2020_
 <br>
 **Avance del Sprint:**
 <br>
-**1. 66% de las historias de usuario implementadas:** 1 equipo (Luis, Pablo y Álvaro) se dedicó a las historias de usuario relacionadas con torneos: 1, 2, 4 (+ Carlos), 5, 6, 7, 9, 11. El otro equipo (Nico y Carlos) se dedicaron a las historias relacionadas con sponsors y jueces: 2, 3, 8, 10 para Nico y 4 para Carlos.
+**1. 66% de las historias de usuario implementadas:** 1 equipo (Luis, Pablo y Álvaro) se dedicó a las historias de usuario relacionadas con torneos: 1, 2, 4 (+ Carlos), 5, 6, 7, 9, 11. El otro equipo (Nicolás y Carlos) se dedicaron a las historias relacionadas con sponsors y jueces: 2, 3, 8, 10 para Nicolás y 4 para Carlos.
 <br>
 **2. Pruebas unitarias:** Cada equipo se ha "rotado" para hacer pruebas unitarias del código de otra persona en su respectivo equipo e historias de usuario.
 <br>
