@@ -11,9 +11,9 @@ _Lunes 11 de mayo de 2020_
 <br>
 **3. Pruebas de integración:** Cada equipo se ha auto-organizado para realizar las pruebas de integración de sus respectivas historias equitativamente.
 <br>
-**4. 85% de las pruebas de interfaz de usuario implementadas:** Se han divido el número de historias para las pruebas de interfaz para equilibrar entre los dos equipos.
+**4. 85% de las pruebas de interfaz de usuario implementadas:** Se han divido el número de historias para las pruebas de interfaz para equilibrar entre todos los miembros.
 <br>
 <br>
 **Análisis retrospectivo:**
-
+El equipo de Nico y Carlos tarda más en realizar las pruebas (de interfaz y de integración) y se quedan algunas porque se olvidan hacer. De todos modos, el equipo vuelve a cumplir con los plazos.
 
