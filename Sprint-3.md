@@ -19,4 +19,5 @@ Se tarda más en realizar algunas pruebas (de interfaz y de integración) y se q
 
 * Pablo: 59
 * **Alvaro:** 60
+* **Luis:** 55
 
