@@ -17,9 +17,9 @@ _Lunes 11 de mayo de 2020_
 **Análisis retrospectivo:**
 Se tarda más en realizar algunas pruebas (de interfaz y de integración) y se quedan algunas porque se olvidan hacer. De esta forma, se incumple el compromiso al que llegamos en el sprint anterior. De todos modos, el equipo vuelve a cumplir con los plazos.
 
-* **Pablo:** 59
-* **Alvaro:** 60
-* **Luis:** 55
-* **Nicolás:** 50
-* **Carlos:** 40
+* **Pablo:** 59 h
+* **Alvaro:** 60 h
+* **Luis:** 55 h
+* **Nicolás:** 50 h
+* **Carlos:** 40 h
 
