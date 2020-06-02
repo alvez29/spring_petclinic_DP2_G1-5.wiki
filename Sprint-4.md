@@ -12,4 +12,4 @@ _Viernes 5 de junio de 2020_
 <br>
 **4. Análisis de SonarCloud:** Se han arreglado 3 malos olores. 
 
-
+* **Carlos:** 20 h
