@@ -17,4 +17,4 @@ El último fin de semana se hicieron muchas pruebas atrasadas. No obstante el eq
 * **Álvaro:** 48 horas
 * **Pablo:** 56 horas
 * **Luis:** 43 horas
-* **Nico:** 38 horas
+* **Nicolás:** 38 horas
