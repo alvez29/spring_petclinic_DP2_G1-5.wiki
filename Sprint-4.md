@@ -8,6 +8,8 @@ _Viernes 5 de junio de 2020_
 <br>
 **2. Pruebas de rendimiento:** Al haber veinte pruebas, cada miembro a realizado 4.
 <br>
-**3.**
+**3. Pruebas de profiling:** Pablo y Alvaro han hecho los análisis, y han realizado dos optimizaciones (una de caché y otra de projections).
+<br>
+**4. Análisis de SonarCloud:** Se han arreglado 3 malos olores. 
 
 
