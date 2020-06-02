@@ -16,3 +16,4 @@ _Lunes 30 marzo de 2020_
 El último fin de semana se hicieron muchas pruebas atrasadas. No obstante el equipo cumple con los plazos. Se acuerda no dejar etas pruebas para último momento en el siguiente sprint. Estimación de tiempo:
 * **Álvaro:** 48 horas
 * **Pablo:** 56 horas
+* **Luis:** 43 horas
