@@ -20,4 +20,5 @@ En este sprint se ha trabajado desde el principio de este y ha tenido un flujo d
 * **Alvaro:** 17 h
 * **Carlos:** 20 h
 * **Pablo:** 29 h
+* **Luis:** 32 h
 
