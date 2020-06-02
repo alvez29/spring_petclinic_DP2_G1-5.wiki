@@ -12,7 +12,7 @@ _Lunes 30 marzo de 2020_
 **3. Pruebas automatizadas utilizando Travis CI:** Se ha configurado el proyecto para que se ejecuten las pruebas automatizadas.
 <br>
 <br>
-**Análisis retrospectivo:**
-El último fin de semana se hicieron muchas pruebas atrasadas. No obstante el equipo cumple con los plazos. Estimación de tiempo:
+**Análisis retrospectivo:**el
+El último fin de semana se hicieron muchas pruebas atrasadas. No obstante el equipo cumple con los plazos. Se acuerda no dejar etas pruebas para último momento en el siguiente sprint. Estimación de tiempo:
 * **Álvaro:** 48 horas
 * **Pablo:** 56 horas
