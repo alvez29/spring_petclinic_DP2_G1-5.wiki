@@ -14,4 +14,4 @@ _Lunes 2 marzo de 2020_
 El grupo se reunió para acabar de idear las historias de usuario y terminar los escenarios. Fue una tarea en grupo en la que todo el grupo aportó.
 
 **Tiempo dedicado estimado:**
-Este sprint se pudo realizar en clase entre todos. Nos costó aproximadamente 2 clases.
+Este sprint se pudo realizar en clase entre todos. Nos costó aproximadamente 2 clases. Como la carga de trabajo era baja no hubo incidencias.
